@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "AI Context Bridge",
+  "description": "Export and import portable AI chat context capsules across AI tools.",
+  "version": "0.1.0",
+  "action": {
+    "default_title": "AI Context Bridge",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/bridge.svg",
+      "32": "icons/bridge.svg",
+      "48": "icons/bridge.svg",
+      "128": "icons/bridge.svg"
+    }
+  },
+  "icons": {
+    "16": "icons/bridge.svg",
+    "32": "icons/bridge.svg",
+    "48": "icons/bridge.svg",
+    "128": "icons/bridge.svg"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "debugger"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content-script.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Context Bridge</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <div>
+          <p class="eyebrow">Context Bridge</p>
+          <h1>Move work between AI tools</h1>
+        </div>
+        <span class="status" id="statusBadge">Ready</span>
+      </header>
+
+      <section class="panel">
+        <h2>Export current chat</h2>
+        <p class="hint">Choose a quick text handoff or a slower bundle with native image files.</p>
+        <label class="field">
+          Target platform
+          <select id="targetPlatform">
+            <option value="generic">Generic</option>
+            <option value="chatgpt">ChatGPT / Codex</option>
+            <option value="claude">Claude</option>
+            <option value="gemini">Gemini</option>
+            <option value="kimi">Kimi</option>
+          </select>
+        </label>
+        <div class="buttonGrid">
+          <button id="exportTextButton" class="secondary">Export context</button>
+          <button id="exportImagesButton" class="primary">Export with images</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Import capsule</h2>
+        <p class="hint">Uploads the capsule context and image files into the current AI tool.</p>
+        <label class="fileDrop" for="importFile">
+          <span>Choose .aictx, .aictx.zip, or JSON file</span>
+          <input id="importFile" type="file" accept=".aictx,.zip,.json,.gz,application/json,application/gzip,application/zip">
+        </label>
+        <button id="importIntoChatButton" class="primary" disabled>Upload into current chat</button>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

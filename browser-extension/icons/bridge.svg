@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="AI Context Bridge icon">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14382d"/>
+      <stop offset="1" stop-color="#0e1f1d"/>
+    </linearGradient>
+    <linearGradient id="bridge" x1="12" y1="84" x2="116" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7ff0a9"/>
+      <stop offset="0.5" stop-color="#f4f7c5"/>
+      <stop offset="1" stop-color="#7fd7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#sky)"/>
+  <path d="M18 82C31 50 49 36 64 36s33 14 46 46" fill="none" stroke="url(#bridge)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M22 82h84" fill="none" stroke="#ecfff2" stroke-width="8" stroke-linecap="round"/>
+  <path d="M34 82V68m15 14V55m15 27V46m15 36V55m15 27V68" fill="none" stroke="#7ff0a9" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="25" cy="82" r="6" fill="#f4f7c5"/>
+  <circle cx="64" cy="36" r="6" fill="#f4f7c5"/>
+  <circle cx="103" cy="82" r="6" fill="#7fd7ff"/>
+  <path d="M42 98h44" fill="none" stroke="#39594f" stroke-width="5" stroke-linecap="round"/>
+</svg>

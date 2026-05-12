@@ -1,0 +1,176 @@
+:root {
+  color-scheme: light;
+  --bg: #f7f7f4;
+  --panel: #ffffff;
+  --text: #20231f;
+  --muted: #687064;
+  --line: #deded6;
+  --accent: #1b6b4a;
+  --accent-strong: #145038;
+  --soft: #e8f2eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 380px;
+  min-height: 520px;
+  margin: 0;
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.shell {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.eyebrow {
+  margin: 0 0 3px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 22px;
+  line-height: 1.12;
+  letter-spacing: 0;
+}
+
+h2 {
+  font-size: 15px;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.status {
+  flex: 0 0 auto;
+  max-width: 120px;
+  padding: 5px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--accent-strong);
+  background: var(--soft);
+  font-size: 12px;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.panel,
+.preview {
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+select,
+button,
+textarea {
+  width: 100%;
+  border-radius: 6px;
+  font: inherit;
+}
+
+select {
+  min-height: 36px;
+  border: 1px solid var(--line);
+  padding: 0 10px;
+  color: var(--text);
+  background: #fff;
+}
+
+button {
+  min-height: 38px;
+  border: 1px solid transparent;
+  padding: 0 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.primary {
+  color: #fff;
+  background: var(--accent);
+}
+
+.primary:hover {
+  background: var(--accent-strong);
+}
+
+.secondary {
+  color: var(--accent-strong);
+  border-color: #b6d6c2;
+  background: var(--soft);
+}
+
+.buttonGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.fileDrop {
+  display: grid;
+  place-items: center;
+  min-height: 62px;
+  border: 1px dashed #aeb8ac;
+  border-radius: 8px;
+  color: var(--accent-strong);
+  background: #fbfcfa;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.fileDrop input {
+  display: none;
+}
+
+textarea {
+  min-height: 160px;
+  resize: vertical;
+  border: 1px solid var(--line);
+  padding: 10px;
+  color: var(--text);
+  background: #fff;
+}
